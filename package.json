@@ -1,0 +1,49 @@
+{
+  "name": "smartbite-api",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "test": "AI_BASE_URL=http://localhost:9999 AI_API_KEY=test AI_CHAT_MODEL=test AI_EMBEDDING_MODEL=test PINECONE_API_KEY=test PINECONE_INDEX_NAME=test JWT_SECRET=test REFRESH_JWT_SECRET=test node --test tests/*.test.js",
+    "check": "find src scripts tests -type f -name \"*.js\" -print0 | xargs -0 -n1 node --check",
+    "migrate:localized-fields": "node scripts/migrate-localized-fields.js"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.2.0",
+    "@langchain/openai": "1.5.5",
+    "@langchain/pinecone": "1.0.3",
+    "@pinecone-database/pinecone": "5.1.2",
+    "axios": "1.18.1",
+    "bcrypt": "6.0.0",
+    "cloudinary": "2.10.0",
+    "mongodb": "6.21.0",
+    "connect-mongo": "5.1.0",
+    "cookie-parser": "1.4.7",
+    "cors": "2.8.6",
+    "dotenv": "17.4.2",
+    "express": "5.2.1",
+    "express-async-handler": "1.2.0",
+    "express-rate-limit": "7.5.1",
+    "express-session": "1.19.0",
+    "i18next": "26.3.6",
+    "i18next-http-middleware": "3.9.7",
+    "jsonwebtoken": "9.0.3",
+    "langchain": "1.5.3",
+    "mongoose": "9.7.4",
+    "multer": "2.2.0",
+    "nodemailer": "9.0.3",
+    "openai": "6.46.0",
+    "passport": "0.7.0",
+    "passport-google-oauth20": "2.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "3.1.14"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "overrides": {
+    "adm-zip": "0.6.0"
+  }
+}
